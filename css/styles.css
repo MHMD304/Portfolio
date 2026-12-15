@@ -118,3 +118,18 @@ h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-.045em}
 @media(max-width:680px){.container{width:min(var(--max),calc(100% - 36px))}.nav-wrap{min-height:68px}.menu-toggle{display:block}.site-nav{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 24px 24px;background:var(--navy);border-top:1px solid rgba(255,255,255,.1);flex-direction:column;align-items:stretch;gap:0}.site-nav.open{display:flex}.site-nav a{padding:12px 0}.site-nav .nav-contact{text-align:center;margin-top:8px}.hero{padding:60px 18px 22px}.hero-grid{grid-template-columns:1fr;gap:42px}.hero h1{font-size:clamp(43px,12vw,62px)}.hero-lead{font-size:16px}.hero-card{justify-self:start;max-width:420px}.portrait-wrap{height:230px}.hero-bottom{margin-top:48px;gap:9px;font-size:8px;letter-spacing:.08em}.section{padding:68px 0}.section-heading{display:block}.section-note{margin-top:13px}.experience-card{grid-template-columns:1fr;gap:10px;padding:23px 0}.experience-title-row{display:block}.experience-type{display:inline-block;margin-bottom:12px}.project-grid{grid-template-columns:1fr}.project-featured{grid-column:auto}.case-study{grid-template-columns:1fr;gap:12px}.skills-grid{grid-template-columns:1fr 1fr}.skill-group{padding:20px 12px 20px 0}.skill-group:not(:first-child){padding-left:12px}.skill-group:nth-child(2){border-right:0}.skill-group:nth-child(3){padding-left:0}.education-layout{grid-template-columns:1fr;gap:12px}.education-card{grid-template-columns:1fr;gap:7px}.contact-section{padding-top:68px}.contact-details{margin-top:55px}}
 @media(max-width:390px){.hero-bottom{flex-wrap:wrap}.hero-bottom i:last-of-type{display:none}.hero-actions .button{width:100%}.skills-grid{grid-template-columns:1fr}.skill-group,.skill-group:not(:first-child){padding:18px 0;border-right:0;border-top:1px solid var(--line)}.skill-group:first-child{border-top:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Certifications */
+.certification-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.certification-card{display:flex;flex-direction:column;align-items:flex-start;min-height:235px;padding:25px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:transform .2s,border-color .2s,box-shadow .2s}
+.certification-card:hover{transform:translateY(-3px);border-color:#b7dcd5;box-shadow:0 14px 32px rgba(23,34,53,.06)}
+.certification-featured{grid-column:1/-1;background:var(--navy);border-color:var(--navy);color:#fff;min-height:210px}
+.certification-category{color:#188b7c;font-size:9px;font-weight:800;letter-spacing:.14em}
+.certification-featured .certification-category{color:var(--accent)}
+.certification-card h3{font-size:20px;line-height:1.35;margin:15px 0 9px}
+.certification-card p{color:var(--muted);font-size:13px;line-height:1.8;margin-bottom:18px;max-width:620px}
+.certification-featured p{color:#bac5d4}
+.certification-card a{margin-top:auto;color:#177f72;font-size:12px;font-weight:800}
+.certification-featured a{color:var(--accent)}
+.certification-card a:hover{text-decoration:underline}
+@media(max-width:680px){.certification-grid{grid-template-columns:1fr}.certification-featured{grid-column:auto}.certification-card{min-height:0}}
