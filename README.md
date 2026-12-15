@@ -1,46 +1,45 @@
 # Mohammad Al Soliman — Software Engineer Portfolio
 
-Personal portfolio website for **Mohammad Al Soliman**, a Computer Science graduate from Lebanese University (2022–2025), based in Lebanon and open to software engineering opportunities.
+A responsive, accessible, static portfolio website presenting my background, professional experience, selected software projects, and technical toolkit.
 
-**Live portfolio:** https://mhmd304.github.io/Portfolio/  
-**GitHub:** https://github.com/MHMD304
+**Live website:** https://mhmd304.github.io/Portfolio/  
+**GitHub profile:** https://github.com/MHMD304
 
 ## Profile
 
-- Computer Science graduate, Lebanese University.
+Computer Science graduate from Lebanese University (2022–2025), based in Lebanon and open to Software Engineer opportunities.
+
 - Frontend Developer at DataTime4IT (remote, Saudi Arabia), January–March 2026.
-- Built approximately 10 client-facing web applications using React.
-- Freelance and personal experience building full-stack applications.
-- Interested in Software Engineer roles involving frontend, backend, and general software development.
+- Contributed to approximately 10 client-facing React web applications.
+- Freelance and independent full-stack project experience.
+- Interested in software engineering across frontend, backend, APIs, and data.
 
 ## Selected projects
 
-The repositories below are available on my GitHub profile:
+| Project | Summary | Repository |
+|---|---|---|
+| ClockWise | Web and Android scheduling application; frontend development, QA, and cross-platform synchronization work. | [Web](https://github.com/MHMD304/ClockWise-Web-Application) · [Android](https://github.com/MHMD304/ClockWise-Mobile-App) |
+| Little Lemon Restaurant | Restaurant application with React frontend and ASP.NET Core backend. | [Repository](https://github.com/MHMD304/Little-Lemon-Restaurant) |
+| AI Travel Agent | Travel assistant prototype using an Express API and OpenAI integration. | [Repository](https://github.com/MHMD304/ai-travel-agent) |
+| Geography Assistant | Country-information assistant exploring semantic search and retrieval-augmented generation. | [Repository](https://github.com/MHMD304/Geography-Assistant-Country-Information-Search) |
+| React E-commerce | E-commerce frontend project with component-based UI and cart state management. | [Repository](https://github.com/MHMD304/ecommerce_site_in_react) |
 
-- [ClockWise Web Application](https://github.com/MHMD304/ClockWise-Web-Application) — web-based scheduling application.
-- [ClockWise Mobile App](https://github.com/MHMD304/ClockWise-Mobile-App) — Android companion application.
-- [Little Lemon Restaurant](https://github.com/MHMD304/Little-Lemon-Restaurant) — restaurant application with a React frontend and ASP.NET Core backend.
-- [AI Travel Agent](https://github.com/MHMD304/ai-travel-agent) — travel assistant application.
-- [Geography Assistant](https://github.com/MHMD304/Geography-Assistant-Country-Information-Search) — country information search assistant.
-- [React E-commerce](https://github.com/MHMD304/ecommerce_site_in_react) — e-commerce frontend project.
+## Technologies represented
 
-## Technologies represented in my projects
+- **Frontend:** React, JavaScript, HTML, CSS, Bootstrap
+- **Backend:** C#, ASP.NET Core, PHP, Node.js, Express, Python
+- **Data:** SQL Server, MySQL, Entity Framework Core, Qdrant
+- **Other:** Java / Android, REST APIs, Git, semantic search, quality assurance
 
-- **Frontend:** HTML, CSS, JavaScript, React, Bootstrap
-- **Backend:** C#, ASP.NET Core, PHP, Python, Node.js / Express
-- **Databases and data:** SQL, Entity Framework Core, MySQL, Qdrant
-- **Other:** Java / Android, REST APIs, Git
+This list reflects technologies used in the projects and does not imply equal proficiency across every tool.
 
-This list reflects technologies present in the portfolio projects; it is not intended to imply equal proficiency in every technology.
+## Website stack
 
-## Website implementation
+- HTML5 and CSS3
+- Vanilla JavaScript
+- Google Fonts (Manrope and DM Sans)
 
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap 5.3.2
-- Font Awesome and Devicon icons
-- Google Fonts
+The site is static and does not require a build process or package installation.
 
 ## Run locally
 
@@ -48,11 +47,23 @@ This list reflects technologies present in the portfolio projects; it is not int
 
    ```bash
    git clone https://github.com/MHMD304/Portfolio.git
+   cd Portfolio
    ```
 
-2. Open `index.html` in a browser.
+2. Open `index.html` in a browser, or serve the folder with any static web server.
 
-The site is a static website and does not require a build step.
+## Repository structure
+
+```text
+.
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── scripts.js
+├── my-image.jpg
+└── Mohammad_Al_SolimanV2.pdf
+```
 
 ## Contact
 
@@ -61,4 +72,4 @@ The site is a static website and does not require a build step.
 
 ---
 
-Built by Mohammad Al Soliman.
+© Mohammad Al Soliman
