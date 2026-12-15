@@ -1,134 +1,75 @@
-# Mohammad Al Soliman - Portfolio Website
+# Mohammad Al Soliman — Software Engineer Portfolio
 
-A modern, responsive portfolio website showcasing my skills as a Full Stack Developer and Software Engineer.
+A responsive, accessible, static portfolio website presenting my background, professional experience, selected software projects, and technical toolkit.
 
-## 🚀 Live Demo
+**Live website:** https://mhmd304.github.io/Portfolio/  
+**GitHub profile:** https://github.com/MHMD304
 
-[View Portfolio]( https://mhmd304.github.io/Portfolio/)
+## Profile
 
-## ✨ Features
+Computer Science graduate from Lebanese University (2022–2025), based in Lebanon and open to Software Engineer opportunities.
 
-- **Responsive Design**: Works perfectly on all devices
-- **Modern UI**: Sci-fi themed with smooth animations
-- **Interactive Elements**: Clickable tech stack orbs and modal popups
-- **Accessibility**: WCAG compliant with keyboard navigation
-- **Performance**: Optimized for fast loading
-- **Mobile First**: Responsive design for all screen sizes
+- Frontend Developer at DataTime4IT (remote, Saudi Arabia), January–March 2026.
+- Contributed to approximately 10 client-facing React web applications.
+- Freelance and independent full-stack project experience.
+- Interested in software engineering across frontend, backend, APIs, and data.
 
-## 🛠️ Tech Stack
+## Selected projects
 
-### Frontend
-- **HTML5** - Semantic markup
-- **CSS3** - Custom properties, animations, and responsive design
-- **JavaScript (ES6+)** - Modern JavaScript with interactive features
-- **Bootstrap 5.3.2** - Responsive framework
+| Project | Summary | Repository |
+|---|---|---|
+| ClockWise | Web and Android scheduling application; frontend development, QA, and cross-platform synchronization work. | [Web](https://github.com/MHMD304/ClockWise-Web-Application) · [Android](https://github.com/MHMD304/ClockWise-Mobile-App) |
+| Little Lemon Restaurant | Restaurant application with React frontend and ASP.NET Core backend. | [Repository](https://github.com/MHMD304/Little-Lemon-Restaurant) |
+| AI Travel Agent | Travel assistant prototype using an Express API and OpenAI integration. | [Repository](https://github.com/MHMD304/ai-travel-agent) |
+| Geography Assistant | Country-information assistant exploring semantic search and retrieval-augmented generation. | [Repository](https://github.com/MHMD304/Geography-Assistant-Country-Information-Search) |
+| React E-commerce | E-commerce frontend project with component-based UI and cart state management. | [Repository](https://github.com/MHMD304/ecommerce_site_in_react) |
 
-### Icons & Fonts
-- **Font Awesome 6.5.0** - Professional icons
-- **Devicon** - Technology stack icons
-- **Google Fonts** - Orbitron & Exo 2 typography
+## Technologies represented
 
-## 🎨 Design Features
+- **Frontend:** React, JavaScript, HTML, CSS, Bootstrap
+- **Backend:** C#, ASP.NET Core, PHP, Node.js, Express, Python
+- **Data:** SQL Server, MySQL, Entity Framework Core, Qdrant
+- **Other:** Java / Android, REST APIs, Git, semantic search, quality assurance
 
-- **Dark Theme**: Sci-fi inspired dark color scheme
-- **Smooth Animations**: Hover effects and transitions
-- **Interactive Tech Orbs**: Clickable technology skill indicators
-- **Professional Modal**: Contact information and profile details
-- **Timeline Design**: Education and experience presentation
-- **Responsive Grid**: Adaptive layout for all devices
+This list reflects technologies used in the projects and does not imply equal proficiency across every tool.
 
-## 📚 Education & Experience
+## Website stack
 
-- **B.Sc. in Computer Science** - Lebanese University
-- **3+ Years** of experience in web development and software engineering
-- **Professional Certificates** from Google, AWS, IBM, Meta, and more
+- HTML5 and CSS3
+- Vanilla JavaScript
+- Google Fonts (Manrope and DM Sans)
 
-## 🔧 Projects Showcase
+The site is static and does not require a build process or package installation.
 
-- Weather App
-- Geography Assistant
-- Archery Academy Website
-- ClockWise Website & Mobile App
-- AI Travel Agent
+## Run locally
 
-## 📱 Contact Information
+1. Clone the repository:
 
-- **Email**: slymanmhamad86@gmail.com
-- **Phone**: +961 81 359 411
-- **Location**: Beirut, Lebanon
-- **GitHub**: [@MHMD304](https://github.com/MHMD304)
-- **Status**: Available for new opportunities
-
-
-## 🚀 Getting Started
-
-1. **Clone the repository**
    ```bash
-   git clone https://github.com/MHMD304/portfolio.git
+   git clone https://github.com/MHMD304/Portfolio.git
+   cd Portfolio
    ```
 
-2. **Open `index.html`** in your browser
+2. Open `index.html` in a browser, or serve the folder with any static web server.
 
-3. **Customize the content** to match your information
+## Repository structure
 
-4. **Deploy to your preferred platform**
-
-## 📁 File Structure
-
-```
-portfolio/
-├── index.html              # Main portfolio page
+```text
+.
+├── index.html
 ├── css/
-│   └── styles.css          # Custom styles and animations
+│   └── styles.css
 ├── js/
-│   └── scripts.js          # Interactive functionality
-├── my-image.jpg            # Profile image
-├── Mohammad_Al_Soliman.pdf # Resume/CV
-└── README.md               # This file
+│   └── scripts.js
+├── my-image.jpg
+└── Mohammad_Al_SolimanV2.pdf
 ```
 
-## 🎯 Key Sections
+## Contact
 
-- **Hero Section**: Galactic Code Warrior introduction
-- **Tech Powers**: Interactive technology skills display
-- **Origin Story**: Education and project timeline
-- **Contact Modal**: Professional contact information
-
-## 🔒 Browser Support
-
-- ✅ Chrome (latest)
-- ✅ Firefox (latest)
-- ✅ Safari (latest)
-- ✅ Edge (latest)
-- ✅ Mobile browsers
-
-## 📈 Performance
-
-- Optimized images and assets
-- Efficient CSS animations
-- Minimal JavaScript footprint
-- Fast loading times
-
-## 🤝 Contributing
-
-While this is my personal portfolio, suggestions and feedback are welcome! Feel free to:
-- Report bugs or issues
-- Suggest improvements
-- Share your thoughts on the design
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 📞 Get In Touch
-
-I'm always interested in new opportunities and collaborations. Whether you have a question, want to discuss a project, or just want to say hello, feel free to reach out!
-
-- **Email**: slymanmhamad86@gmail.com
-- **GitHub**: [@MHMD304](https://github.com/MHMD304)
+- Email: slymanmhamad86@gmail.com
+- GitHub: https://github.com/MHMD304
 
 ---
 
-**Built with ❤️ by Mohammad Al Soliman**
-
-*"Transforming ideas into digital reality through code"*
+© Mohammad Al Soliman
