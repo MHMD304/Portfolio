@@ -1,134 +1,64 @@
-# Mohammad Al Soliman - Portfolio Website
+# Mohammad Al Soliman — Software Engineer Portfolio
 
-A modern, responsive portfolio website showcasing my skills as a Full Stack Developer and Software Engineer.
+Personal portfolio website for **Mohammad Al Soliman**, a Computer Science graduate from Lebanese University (2022–2025), based in Lebanon and open to software engineering opportunities.
 
-## 🚀 Live Demo
+**Live portfolio:** https://mhmd304.github.io/Portfolio/  
+**GitHub:** https://github.com/MHMD304
 
-[View Portfolio]( https://mhmd304.github.io/Portfolio/)
+## Profile
 
-## ✨ Features
+- Computer Science graduate, Lebanese University.
+- Frontend Developer at DataTime4IT (remote, Saudi Arabia), January–March 2026.
+- Built approximately 10 client-facing web applications using React.
+- Freelance and personal experience building full-stack applications.
+- Interested in Software Engineer roles involving frontend, backend, and general software development.
 
-- **Responsive Design**: Works perfectly on all devices
-- **Modern UI**: Sci-fi themed with smooth animations
-- **Interactive Elements**: Clickable tech stack orbs and modal popups
-- **Accessibility**: WCAG compliant with keyboard navigation
-- **Performance**: Optimized for fast loading
-- **Mobile First**: Responsive design for all screen sizes
+## Selected projects
 
-## 🛠️ Tech Stack
+The repositories below are available on my GitHub profile:
 
-### Frontend
-- **HTML5** - Semantic markup
-- **CSS3** - Custom properties, animations, and responsive design
-- **JavaScript (ES6+)** - Modern JavaScript with interactive features
-- **Bootstrap 5.3.2** - Responsive framework
+- [ClockWise Web Application](https://github.com/MHMD304/ClockWise-Web-Application) — web-based scheduling application.
+- [ClockWise Mobile App](https://github.com/MHMD304/ClockWise-Mobile-App) — Android companion application.
+- [Little Lemon Restaurant](https://github.com/MHMD304/Little-Lemon-Restaurant) — restaurant application with a React frontend and ASP.NET Core backend.
+- [AI Travel Agent](https://github.com/MHMD304/ai-travel-agent) — travel assistant application.
+- [Geography Assistant](https://github.com/MHMD304/Geography-Assistant-Country-Information-Search) — country information search assistant.
+- [React E-commerce](https://github.com/MHMD304/ecommerce_site_in_react) — e-commerce frontend project.
 
-### Icons & Fonts
-- **Font Awesome 6.5.0** - Professional icons
-- **Devicon** - Technology stack icons
-- **Google Fonts** - Orbitron & Exo 2 typography
+## Technologies represented in my projects
 
-## 🎨 Design Features
+- **Frontend:** HTML, CSS, JavaScript, React, Bootstrap
+- **Backend:** C#, ASP.NET Core, PHP, Python, Node.js / Express
+- **Databases and data:** SQL, Entity Framework Core, MySQL, Qdrant
+- **Other:** Java / Android, REST APIs, Git
 
-- **Dark Theme**: Sci-fi inspired dark color scheme
-- **Smooth Animations**: Hover effects and transitions
-- **Interactive Tech Orbs**: Clickable technology skill indicators
-- **Professional Modal**: Contact information and profile details
-- **Timeline Design**: Education and experience presentation
-- **Responsive Grid**: Adaptive layout for all devices
+This list reflects technologies present in the portfolio projects; it is not intended to imply equal proficiency in every technology.
 
-## 📚 Education & Experience
+## Website implementation
 
-- **B.Sc. in Computer Science** - Lebanese University
-- **3+ Years** of experience in web development and software engineering
-- **Professional Certificates** from Google, AWS, IBM, Meta, and more
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5.3.2
+- Font Awesome and Devicon icons
+- Google Fonts
 
-## 🔧 Projects Showcase
+## Run locally
 
-- Weather App
-- Geography Assistant
-- Archery Academy Website
-- ClockWise Website & Mobile App
-- AI Travel Agent
+1. Clone the repository:
 
-## 📱 Contact Information
-
-- **Email**: slymanmhamad86@gmail.com
-- **Phone**: +961 81 359 411
-- **Location**: Beirut, Lebanon
-- **GitHub**: [@MHMD304](https://github.com/MHMD304)
-- **Status**: Available for new opportunities
-
-
-## 🚀 Getting Started
-
-1. **Clone the repository**
    ```bash
-   git clone https://github.com/MHMD304/portfolio.git
+   git clone https://github.com/MHMD304/Portfolio.git
    ```
 
-2. **Open `index.html`** in your browser
+2. Open `index.html` in a browser.
 
-3. **Customize the content** to match your information
+The site is a static website and does not require a build step.
 
-4. **Deploy to your preferred platform**
+## Contact
 
-## 📁 File Structure
-
-```
-portfolio/
-├── index.html              # Main portfolio page
-├── css/
-│   └── styles.css          # Custom styles and animations
-├── js/
-│   └── scripts.js          # Interactive functionality
-├── my-image.jpg            # Profile image
-├── Mohammad_Al_Soliman.pdf # Resume/CV
-└── README.md               # This file
-```
-
-## 🎯 Key Sections
-
-- **Hero Section**: Galactic Code Warrior introduction
-- **Tech Powers**: Interactive technology skills display
-- **Origin Story**: Education and project timeline
-- **Contact Modal**: Professional contact information
-
-## 🔒 Browser Support
-
-- ✅ Chrome (latest)
-- ✅ Firefox (latest)
-- ✅ Safari (latest)
-- ✅ Edge (latest)
-- ✅ Mobile browsers
-
-## 📈 Performance
-
-- Optimized images and assets
-- Efficient CSS animations
-- Minimal JavaScript footprint
-- Fast loading times
-
-## 🤝 Contributing
-
-While this is my personal portfolio, suggestions and feedback are welcome! Feel free to:
-- Report bugs or issues
-- Suggest improvements
-- Share your thoughts on the design
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 📞 Get In Touch
-
-I'm always interested in new opportunities and collaborations. Whether you have a question, want to discuss a project, or just want to say hello, feel free to reach out!
-
-- **Email**: slymanmhamad86@gmail.com
-- **GitHub**: [@MHMD304](https://github.com/MHMD304)
+- Email: slymanmhamad86@gmail.com
+- GitHub: https://github.com/MHMD304
 
 ---
 
-**Built with ❤️ by Mohammad Al Soliman**
-
-*"Transforming ideas into digital reality through code"*
+Built by Mohammad Al Soliman.
